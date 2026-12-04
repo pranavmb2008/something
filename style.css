@@ -1,0 +1,16 @@
+*{
+    margine: 100;
+    padding: 1000;
+    
+    
+}
+body{
+    background-color:crimson;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h1, h3, h5{
+    color:chartreuse;
+}
+h1{
+    text-align: center;
+}
